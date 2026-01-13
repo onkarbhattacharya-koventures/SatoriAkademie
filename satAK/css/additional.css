@@ -1,0 +1,595 @@
+/* Additional styles for 5 Säulen, Vehikel, and Protokoll sections */
+
+/* 5 Säulen Carousel */
+.carousel-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #2d5a27 0%, #4a7c59 100%);
+    border-radius: 20px;
+    padding: 40px 60px;
+    box-shadow: 0 15px 35px rgba(45, 90, 39, 0.3);
+    overflow: visible;
+}
+
+.carousel-wrapper {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+}
+
+.saule-card {
+    background: white;
+    padding: 40px 30px;
+    text-align: center;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.saule-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2d5a27, #4a7c59);
+}
+
+.saule-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2d5a27, #4a7c59);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: white;
+    font-size: 2rem;
+}
+
+.saule-card h3 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.saule-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.saule-content h4 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.saule-content ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.saule-content li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: #555;
+}
+
+.saule-content li:last-child {
+    border-bottom: none;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.9);
+    color: #2d5a27;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.carousel-btn:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.indicator.active {
+    background: white;
+    transform: scale(1.3);
+    border-color: rgba(255,255,255,0.3);
+}
+
+.indicator:hover {
+    background: rgba(255,255,255,0.8);
+    transform: scale(1.1);
+}
+
+/* Mobile Responsiveness for Carousel */
+@media (max-width: 768px) {
+    .carousel-container {
+        max-width: 100%;
+        margin: 0 20px;
+        padding: 30px 50px;
+    }
+    
+    .saule-card {
+        padding: 30px 20px;
+        min-height: 450px;
+    }
+    
+    .saule-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .saule-card h3 {
+        font-size: 1.6rem;
+    }
+    
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel-container {
+        padding: 20px 40px;
+    }
+    
+    .saule-card {
+        min-height: 400px;
+    }
+}
+
+/* Vehikel Section */
+.vehikel-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.vehikel-card {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 25px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.vehikel-card:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.vehikel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, var(--primary), #4a7c59);
+    color: white;
+    cursor: pointer;
+}
+
+.vehikel-title-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.vehikel-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.vehikel-title-group h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.4rem;
+}
+
+.vehikel-title-group p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+.vehikel-toggle {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.vehikel-card.open .vehikel-toggle {
+    transform: rotate(180deg);
+}
+
+.vehikel-detail {
+    display: none;
+    padding: 30px;
+    background: white;
+}
+
+.vehikel-card.open .vehikel-detail {
+    display: block;
+    animation: slideDown 0.3s ease;
+}
+
+.stats-row {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: var(--bg-light);
+    border-radius: var(--radius);
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary);
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+.vehikel-content {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.vehikel-text {
+    flex: 1;
+}
+
+.vehikel-text h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vehikel-text ul {
+    list-style: none;
+    padding: 0;
+}
+
+.vehikel-text li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.vehikel-text li:last-child {
+    border-bottom: none;
+}
+
+.vehikel-image {
+    flex: 0 0 300px;
+}
+
+/* Protokoll Section */
+.protokoll-section {
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.protokoll-section h3 {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    justify-content: center;
+}
+
+.protokoll-section h3 i {
+    color: #2d5a27;
+    font-size: 2rem;
+}
+
+.protokoll-section .carousel-container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    background: linear-gradient(135deg, #2d5a27 0%, #4a7c59 100%);
+    border-radius: 20px;
+    padding: 40px 60px;
+    box-shadow: 0 15px 35px rgba(45, 90, 39, 0.3);
+    overflow: visible;
+}
+
+.protokoll-section .carousel-wrapper {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.protokoll-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.protokoll-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2d5a27, #4a7c59);
+}
+
+.protokoll-card h4 {
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.protokoll-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.protokoll-section .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.9);
+    color: #2d5a27;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.protokoll-section .carousel-btn:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.protokoll-section .carousel-btn.prev {
+    left: 10px;
+}
+
+.protokoll-section .carousel-btn.next {
+    right: 10px;
+}
+
+.protokoll-section .carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.protokoll-section .indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.protokoll-section .indicator.active {
+    background: white;
+    transform: scale(1.3);
+    border-color: rgba(255,255,255,0.3);
+}
+
+.protokoll-section .indicator:hover {
+    background: rgba(255,255,255,0.8);
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .protokoll-section {
+        margin-bottom: 40px;
+    }
+    
+    .protokoll-section .carousel-container {
+        padding: 30px 50px;
+        margin: 0 20px;
+    }
+    
+    .protokoll-card {
+        padding: 30px 20px;
+        min-height: 200px;
+    }
+    
+    .protokoll-card h4 {
+        font-size: 1.3rem;
+    }
+    
+    .protokoll-card p {
+        font-size: 1rem;
+    }
+    
+    .protokoll-section .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .protokoll-section .carousel-container {
+        padding: 20px 40px;
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .vehikel-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .vehikel-image {
+        flex: none;
+    }
+    
+    .stats-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .protokoll-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .step-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .step {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-header,
+    .vehikel-header {
+        padding: 20px;
+    }
+    
+    .vehikel-detail,
+    .protokoll-section {
+        padding: 20px;
+    }
+    
+    .vehikel-title-group {
+        gap: 15px;
+    }
+    
+    .vehikel-icon,
+    .card-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Footer */
+footer {
+    background: var(--primary);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer img {
+    height: 60px;
+    margin: 0 auto 20px;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.8;
+}

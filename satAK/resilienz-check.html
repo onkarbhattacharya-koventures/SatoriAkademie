@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resilienz Check - Satori Akademie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/custom.min.css">
+    <link rel="stylesheet" href="css/resilienz-check.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <nav>
+            <a href="/" class="logo"><img src="assets/img/satori-akademie-20_xs_nobg.png" alt="satori logo" height="100" style="margin: 0; padding: 0; border: none;"/></a>
+            <button class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-tabs">
+                <button class="nav-tab" onclick="window.location.href='/'">Startseite</button>
+                <button class="nav-tab active">Resilienz Check</button>
+                <button class="nav-tab" onclick="window.location.href='/#protokoll'">Das Protokoll</button>
+                <button class="nav-tab" onclick="window.location.href='/#kontakt'">Kontakt</button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+        <h1>RESILIENZ CHECK</h1>
+        <p class="psmall">Finden Sie heraus, welcher Ansatz der Satori Akademie am besten zu Ihnen passt. Wählen Sie zunächst Ihre Zielgruppe und machen Sie dann den passenden Check.</p>
+    </div>
+</section>
+
+<!-- TARGET SELECTION CAROUSEL -->
+<section id="target-selection" class="section-alt">
+    <div class="container">
+        <h2 class="text-center">Wählen Sie Ihre Zielgruppe</h2>
+        <p class="text-center" style="max-width:800px; margin:0 auto 40px;">Klicken Sie auf die Kategorie, die am besten zu Ihnen passt, um den entsprechenden Resilienz-Check zu starten.</p>
+        
+        <div class="target-carousel">
+            <div class="target-grid">
+                <div class="target-card" onclick="selectTarget('121')">
+                    <div class="target-icon"><i class="fas fa-user"></i></div>
+                    <h3>1 zu 1</h3>
+                    <p>Individuelle Resilienz-Begleitung für persönliche Entwicklung</p>
+                    <div class="target-features">
+                        <span>• Stress & Erschöpfung</span>
+                        <span>• Potenzialentfaltung</span>
+                        <span>• Persönliche Begleitung</span>
+                    </div>
+                </div>
+                
+                <div class="target-card" onclick="selectTarget('eltern')">
+                    <div class="target-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Eltern & Kinder</h3>
+                    <p>Unterstützung für Familien mit besonderen Herausforderungen</p>
+                    <div class="target-features">
+                        <span>• ADHS & Hochbegabung</span>
+                        <span>• Konzentrationsprobleme</span>
+                        <span>• Naturverbindung</span>
+                    </div>
+                </div>
+                
+                <div class="target-card" onclick="selectTarget('schulen')">
+                    <div class="target-icon"><i class="fas fa-school"></i></div>
+                    <h3>Schulen</h3>
+                    <p>Programme für Bildungseinrichtungen und Lehrkräfte</p>
+                    <div class="target-features">
+                        <span>• Unruhe & Belastung</span>
+                        <span>• Naturprojekte</span>
+                        <span>• Präventionskonzepte</span>
+                    </div>
+                </div>
+                
+                <div class="target-card" onclick="selectTarget('unternehmen')">
+                    <div class="target-icon"><i class="fas fa-building"></i></div>
+                    <h3>Unternehmen</h3>
+                    <p>Resilienz und Führung für Organisationen</p>
+                    <div class="target-features">
+                        <span>• Stress & Burnout</span>
+                        <span>• Führung & Teamdynamik</span>
+                        <span>• Organisationsresilienz</span>
+                    </div>
+                </div>
+                
+                <div class="target-card" onclick="selectTarget('blaulicht')">
+                    <div class="target-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Blaulicht Verbände</h3>
+                    <p>Spezielle Programme für Einsatzkräfte</p>
+                    <div class="target-features">
+                        <span>• Psychische Belastung</span>
+                        <span>• Präventionskonzepte</span>
+                        <span>• Körperorientiert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- QUIZ SECTION -->
+<div id="quiz-area" class="quiz-wrapper container" style="display: none;">
+
+    <!-- 121 -->
+    <div id="quiz-121" class="quiz-section">
+        <div class="quiz-card">
+            <div class="quiz-intro">
+                <h2>Für dich: Resilienz-Check 1:1</h2>
+                <p>Wenn du gerade mit Stress, Erschöpfung, Diagnosen oder „Dauer-Überforderung" kämpfst –<br>
+                    oder spürst, dass viel mehr Potenzial in dir steckt, als du bisher lebst, kann das Resilienzprotokoll der Satori Akademie ein stabiler Rahmen sein.
+                    <br><br>
+                    <b>Hand aufs Herz:</b> Je öfter du bei den folgenden Fragen innerlich „Ja" oder „teilweise" sagst, desto eher profitierst du von einer individuellen 1:1-Begleitung.
+                </p>
+            </div>
+            <div class="checklist">
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du das Gefühl, dass du trotz Pausen oder Urlaub nie wirklich tief erholst – als würde im Hintergrund ständig ein Motor laufen?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Weißt du theoretisch ziemlich genau, was dir guttun würde (besser schlafen, weniger Bildschirm, mehr Bewegung, anderes Essen, Mentaltraining) – schaffst es aber nicht, es konsequent umzusetzen?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Erlebst du Phasen, in denen du dich mit Handy, Serien, Essen, Arbeit, Gaming oder anderen „Betäubungen" ablenkst, obwohl du merkst, dass es dir langfristig schadet?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Fällt es dir schwer, dich länger zu konzentrieren oder bei einer Sache zu bleiben – obwohl du weißt, dass du eigentlich klug und fähig bist?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du das Gefühl, mehr Potenzial zu haben (mental, körperlich, beruflich), weißt aber nicht, wie du es strukturiert freilegen kannst, ohne noch mehr Stress oder Burnout-Risiko?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Sind Schlaf, Energie oder Verdauung seit längerem „irgendwie neben der Spur", und bisherige Versuche (Tipps, Apps, Ratgeber, Kurse) haben nur kurz oder gar nicht geholfen?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Spürst du eine wachsende Entfremdung von deinem Körper und von der Natur – viel Bildschirm, wenig Wald, frische Luft, echte Bewegung und echtes Essen?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du den Eindruck, oft aus Impuls, Stress oder alten Mustern zu reagieren (Streit, Rückzug, Prokrastination), statt bewusst zu entscheiden, wie du handeln möchtest?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Erlebst du wiederkehrende Phasen von innerer Leere, Sinnfragen oder Selbstzweifeln – egal, wie viel du nach außen leistest oder erreichst?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Wünschst du dir eine klare, logisch aufgebaute Struktur – eine Art „Betriebssystem" für dein Leben –, die dir hilft, stabiler, gesünder und wirksamer zu werden, statt an einzelnen Symptomen herumzudoktern?</div></div>
+            </div>
+            <div style="text-align:center; margin-top:20px;"><button class="btn btn-primary" onclick="showResult(this)">Auswertung anzeigen</button></div>
+            <div class="result-view">
+                <div class="result-box">
+                    <p><strong>Du hast mehrere Punkte bestätigt.<br></strong>Dann ist nicht mehr Wissen dein Engpass, sondern ein klares System, das bei deinen Fundamenten ansetzt – Atmung, Schlaf, Ernährung, Bewegung und Geist – und dir hilft, Schritt für Schritt ins Handeln zu kommen. Die 1:1-Begleitung der Satori Akademie ersetzt keine Therapie, kann dich aber dabei unterstützen, ein stabiles, artgerechteres Leben aufzubauen.</p>
+                </div>
+                <a href="/ #kontakt" class="btn btn-primary">1:1-Begleitung anfragen</a>
+                <a href="/?target=121" class="btn btn-secondary" style="margin-left: 10px;">Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ELTERN -->
+    <div id="quiz-eltern" class="quiz-section">
+        <div class="quiz-card">
+            <div class="quiz-intro">
+                <h2>Für Eltern: Kurz-Check</h2>
+                <p>Hochbegabung, ADHS oder einfach "falsches System"?<br><br>
+                    Viele Eltern fühlen sich hilflos und unter Druck. Oft greifen sie – mangels Alternativen – zu Medikamenten, damit ihr Kind besser „in die Form" von Schule und System passt, obwohl sie spüren, dass das eigentliche Problem tiefer liegt.
+                    <br><br>
+                    <b>Hand aufs Herz:</b> Spüren Sie, dass Ihr Kind eigentlich nicht ‚falsch' ist, sondern nur nicht die richtigen Werkzeuge hat und auf eine Umgebung reagiert, die ihm nicht guttut? Nutzen Sie die folgenden Fragen als Kompass, um die wahren Ursachen hinter dem Verhalten zu erkennen:
+                </p>
+            </div>
+            <div class="checklist">
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du das Gefühl, dass dein Kind häufiger gestresst, gereizt oder „schnell überfordert" ist, obwohl objektiv kein großer Druck da sein sollte?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Fällt es deinem Kind schwer, sich länger zu konzentrieren (z.B. bei Hausaufgaben), obwohl du merkst, dass es eigentlich klug ist und sein Potenzial nicht wirklich entfalten kann?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du den Eindruck, dass dein Kind zu wenig draußen ist und zu wenig natürliche Bewegung hat – verglichen mit dem, was du dir „artgerecht" vorstellen würdest?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Macht dir die Bildschirmzeit deines Kindes (Handy, Konsole, Tablet, PC) Sorgen – z.B. weil alles andere dagegen „langweilig" wirkt und es kaum noch innere Ruhe findet?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Beobachtest du bei deinem Kind Ein- oder Durchschlafprobleme, starke Müdigkeit am Morgen oder insgesamt wenig stabile Energie über den Tag?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du das Gefühl, dass dein Kind emotional instabil ist – sich innerlich zurückzieht, „zumacht" oder schwer über Gefühle spricht, auch wenn ihr eigentlich ein gutes Verhältnis habt?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Reagiert dein Kind bei Misserfolgen, Kritik oder Konflikten oft sehr heftig (Wut, Rückzug, Selbstabwertung) und tut sich schwer, wieder in die Balance zu kommen oder diszipliniert dranzubleiben?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Wünschst du dir für dein Kind mehr Selbstvertrauen, innere Stärke, gesunde Disziplin und eine klare Perspektive – das Gefühl: „Ich schaffe das und weiß, wofür ich es tue"?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Hast du den Eindruck, dass Ernährung und Körperbewusstsein zu kurz kommen – z.B. viel Zucker, Fertigessen, Snacks, aber wenig Wissen darüber, was dem Körper wirklich guttut?</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Kennst du das Bild, dass dein Kind eher 10 Automarken aufzählen kann als 10 heimische Bäume – und fragst du dich, ob Naturwissen, praktische Lebenskompetenzen und echte Zukunftsperspektiven in Schule und Alltag fehlen?</div></div>
+            </div>
+            <div style="text-align:center; margin-top:20px;"><button class="btn btn-primary" onclick="showResult(this)">Auswertung anzeigen</button></div>
+            <div class="result-view">
+                <div class="result-box">
+                    <p><strong>Sie haben mehrere Punkte bestätigt.<br></strong>Bevor wir versuchen, das Kind passend zu machen, sollten wir prüfen, ob die Voraussetzungen passen. Oft sind ‚Verhaltensauffälligkeiten' nichts anderes als gesunde Reaktionen auf ein unnatürliches Leben – finden Sie heraus, wo die Balance wirklich fehlt!</p>
+                </div>
+                <a href="/#kontakt" class="btn btn-primary">Beratung anfragen</a>
+                <a href="/?target=eltern" class="btn btn-secondary" style="margin-left: 10px;">Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCHULEN -->
+    <div id="quiz-schulen" class="quiz-section">
+        <div class="quiz-card">
+            <div class="quiz-intro">
+                <h2>Für Schulen: Bedarfs-Check</h2>
+            </div>
+            <div class="checklist">
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Schüler*innen haben zunehmend Konzentrationsprobleme durch digitale Überlastung und kurzen Aufmerksamkeitsspannen.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Lehrer*innen und Teams sind oft gestresst, mit Schlafstörungen und Erschöpfung durch hohen Arbeitsdruck.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Das aktuelle Curriculum vernachlässigt praktische Lebenskompetenzen wie Resilienz, Bewegung und Stressmanagement.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Es fehlt an interdisziplinären Angeboten, die Naturverbundenheit, Teambuilding und nachhaltige Entwicklung fördern.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Psychische Belastungen bei Jugendlichen (z. B. Angst, Isolation) nehmen zu, und Präventionsprogramme sind unzureichend.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Sie suchen praxisnahe Module, die Gesundheit (z. B. Atmung, Ernährung) und emotionale Intelligenz in den Unterricht integrieren.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Es fehlt an interdisziplinären Angeboten, die Naturverbundenheit, Teambuilding und nachhaltige Entwicklung fördern.</div></div>
+                <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox-circle"><i class="fas fa-check"></i></div><div class="check-text">Sie hätten gerne einen Perma-Kultur-Selbstversorger-Garten mit Kompost-Modul und aktiven Mokroorganismen!</div></div>
+            </div>
+            <div style="text-align:center; margin-top:20px;"><button class="btn btn-primary" onclick="showResult(this)">Auswertung anzeigen</button></div>
+            <div class="result-view">
+                <div class="result-box">
+                    <p><strong>Umfeld und Werkzeug</strong><br>Bevor wir versuchen, das Kind passend zu machen, sollten wir prüfen, ob der Rahmen überhaupt passt. Oft sind ‚Verhaltensauffälligkeiten' nichts anderes als gesunde Reaktionen auf ein unnatürliches Leben – finden Sie heraus, wo die Balance wirklich fehlt!</p>
+                </div>
+                <a href="/#kontakt" class="btn btn-primary">Gespräch vereinbaren</a>
+                <a href="/?target=schulen" class="btn btn-secondary" style="margin-left: 10px;">Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- UNTERNEHMEN -->
+    <div id="quiz-unternehmen" class="quiz-section">
+        <div class="quiz-card">
+            <div class="quiz-intro">
+                <h2>Für Unternehmen: Der Resilienz-Check</h2>
+                <p><strong>Kulturwandel oder Kosmetik?</strong><br>
+                Die folgenden Fragen sind kein Audit, sondern eine Einladung zur ehrlichen Standortbestimmung.
+                Wenn Sie mehrere davon mit „Ja" oder „teilweise" beantworten, investieren Sie vermutlich viel
+                in Symptombekämpfung – und zu wenig in die System- und Resilienzbasis Ihrer Organisation. <br><br>
+                <em>Machen Sie den Check: Wenn Sie bei mehr als 3 Punkten nicken, braucht Ihr Team kein weiteres PowerPoint-Seminar.</em></p>
+            </div>
+            
+            <div class="checklist">
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Recruiting-Paradoxon:</strong> Stellen Sie nach Fachwissen ein, müssen aber wegen mangelnder Soft Skills (Haltung, Teamfähigkeit) wieder kündigen?</div>
+                </div>
+                
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Verpuffungs-Effekt:</strong> Hält die Motivation nach Trainings nur kurz an, weil das Wissen nicht körperlich verankert wurde?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Krankenstand trotz Benefits:</strong> Steigen Ausfalltage durch psychische Belastung, obwohl Sie Obstkörbe oder Homeoffice anbieten?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Führung unter Druck:</strong> Reagieren Führungskräfte im Stress mit "Tunnelblick" und Emotionen, statt Ruhe auszustrahlen?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Silo-Denken & Pseudo-Harmonie:</strong> Wird in Meetings genickt, aber im Flur anders geredet? Fehlt echtes Vertrauen für konstruktive Konflikte?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Innovationsbremse:</strong> Scheuen Mitarbeiter Verantwortung und Fehler, sodass Innovationen ausbleiben (fehlendes Growth Mindset)?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Quiet Quitting:</strong> Machen viele nur "Dienst nach Vorschrift", weil das gemeinsame "Warum" und die emotionale Bindung fehlen?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Digitale Erschöpfung:</strong> Klagt das Team über Konzentrationsmangel, ständige Erreichbarkeit und fehlende Strategien für Deep Work?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Fehlende Agilität:</strong> Reagiert die Belegschaft auf notwendige Veränderungen mit Widerstand und Angst statt mit Anpassungsfähigkeit?</div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text"><strong>Energie-Loch:</strong> Bricht die Produktivität nachmittags ein, weil Basics wie Ernährung und Biorhythmus ignoriert werden?</div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:20px;">
+                <button class="btn btn-primary" onclick="showResult(this)">Auswertung anzeigen</button>
+            </div>
+
+            <div class="result-view">
+                <div class="result-box">
+                    <p><strong>Ergebnis: Haben Sie sich wiedererkannt?</strong></p>
+                    <p>Diese Probleme lassen sich nicht wegdiskutieren, aber sie lassen sich trainieren. Die Satori Akademie schließt die Lücke zwischen „Wollen" und „Können". Wir machen Resilienz, Führung und Teamgeist messbar und erlebbar.</p>
+                    <p><em>Lassen Sie uns über das Fundament Ihres Unternehmens sprechen.</em></p>
+                </div>
+                <a href="/#kontakt" class="btn btn-primary">Strategiegespräch anfragen</a>
+                <a href="/?target=unternehmen" class="btn btn-secondary" style="margin-left: 10px;">Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- BLAULICHT -->
+    <div id="quiz-blaulicht" class="quiz-section">
+        <div class="quiz-card">
+            <div class="quiz-intro">
+                <h2>Für Blaulichtorganisationen: Resilienz-Check</h2>
+                <p>
+                    Die folgenden Fragen sind kein Audit, sondern eine Einladung zur ehrlichen Bestandsaufnahme.
+                    Wenn Sie mehrere davon mit „Ja" oder „teilweise" beantworten, arbeiten Ihre Einsatzkräfte
+                    vermutlich oft an der Belastungsgrenze – und es wird viel Energie in Symptombekämpfung statt
+                    in ein strukturiertes Resilienzsystem investiert.
+                </p>
+            </div>
+
+            <div class="checklist">
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Nehmen psychische Belastungen, Erschöpfung oder Langzeitausfälle nach belastenden Einsätzen spürbar zu –
+                        trotz bestehender PSNV- oder Unterstützungsangebote?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Steigen Krankenstände (z.B. Rücken, Schlafstörungen, Stressfolgen), oder fallen erfahrene Kräfte häufiger
+                        aus, weil die Regeneration nicht mehr hinterherkommt?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Wird es zunehmend schwieriger, Nachwuchs zu gewinnen und langfristig zu binden – gerade im Ehrenamt oder
+                        bei hoher Einsatzdichte?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Beobachten Sie bei langjährigen Kräften mehr Erschöpfung, Zynismus oder „Dienst nach Vorschrift",
+                        obwohl sie fachlich nach wie vor stark sind?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Kommt es in Übungen oder Einsätzen immer wieder zu Missverständnissen, Funkproblemen oder
+                        Reibungsverlusten in der Kommunikation, die den Stress zusätzlich erhöhen?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Erleben Sie Spannungen zwischen Generationen (z.B. „alte Garde" vs. junge Kräfte), wenn es um Themen wie
+                        Gesundheit, psychische Belastung, Fehlerkultur oder Führungsstil geht?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Haben Einsatzkräfte nach schweren oder belastenden Lagen zu wenig strukturierte Räume und Werkzeuge,
+                        um Erlebtes wirklich zu verarbeiten – es geht oft einfach „weiter"?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Deckt Ihre Ausbildung Technik und Taktik gut ab, lässt aber Kompetenzen wie Selbstregulation,
+                        Stresssteuerung, Emotions- und Konfliktkompetenz weitgehend untrainiert?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Fühlen sich Führungs- und Leitungskräfte zwischen Einsatzdienst, Verwaltung, Personalnot und
+                        Verantwortung für die Mannschaft zunehmend aufgerieben?
+                    </div>
+                </div>
+
+                <div class="check-item" onclick="toggleCheck(this)">
+                    <div class="checkbox-circle"><i class="fas fa-check"></i></div>
+                    <div class="check-text">
+                        Haben Sie bereits Fortbildungen, Supervision oder Gesundheitstage durchgeführt, ohne dass sich
+                        Belastungserleben, Kultur und Zusammenarbeit dauerhaft spürbar verbessert haben?
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:20px;">
+                <button class="btn btn-primary" onclick="showResult(this)">Auswertung anzeigen</button>
+            </div>
+
+            <div class="result-view">
+                <div class="result-box">
+                    <p>
+                        <strong>System statt Symptom für Einsatzkräfte.</strong>
+                        Wenn Sie mehrere Punkte markiert haben, zeigt sich: Technik und Taktik allein reichen nicht mehr.
+                        Das Resilienzprotokoll der Satori Akademie verbindet einsatznahe Erlebnisräume (Waldseilgarten,
+                        Natur, Bewegung, Kampfkunst) mit neurobiologisch fundiertem Stress- und Selbstregulationstraining –
+                        um Gesundheit, Eigensicherung, Teamkommunikation und Kameradschaft langfristig zu stärken.
+                    </p>
+                </div>
+                <a href="/#kontakt" class="btn btn-primary">Strategiegespräch anfragen</a>
+                <a href="/?target=blaulicht" class="btn btn-secondary" style="margin-left: 10px;">Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="back-to-selection" style="text-align: center; margin-top: 40px;">
+        <button class="btn btn-secondary" onclick="backToSelection()">Andere Zielgruppe wählen</button>
+    </div>
+</div>
+
+<!-- VEHIKEL AREA -->
+<div id="vehikel-area" class="section-alt" style="display: none;">
+    <div class="container">
+        <h2 class="text-center">Unsere Vehikel zur Umsetzung</h2>
+        <p class="text-center" style="max-width:800px; margin:0 auto 40px;">Hier findet die Veränderung statt. Praktische Anwendung der 5 Säulen in verschiedenen Lernumgebungen.</p>
+
+        <div class="vehikel-wrapper">
+
+            <!-- 1. WALDSEILGARTEN -->
+            <div class="vehikel-card open">
+                <div class="vehikel-header" onclick="toggleVehikel(this)">
+                    <div class="vehikel-title-group">
+                        <span class="vehikel-icon"><i class="fas fa-tree"></i></span>
+                        <div><h3>Waldseilgarten Laubfrosch</h3><p>Der geschützte Erfahrungsraum für echtes Lernen unter realen Bedingungen</p></div>
+                    </div>
+                    <div class="vehikel-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="vehikel-detail">
+                    <div class="stats-row">
+                        <div class="stat-item"><div class="stat-number">18</div><div class="stat-label">Jahre Erfahrung</div></div>
+                        <div class="stat-item"><div class="stat-number">0</div><div class="stat-label">Unfälle</div></div>
+                        <div class="stat-item"><div class="stat-number">DIN 15567</div><div class="stat-label">Zertifiziert</div></div>
+                    </div>
+                    <div class="vehikel-content">
+                        <div class="vehikel-text">
+                            <h4><i class="fas fa-lightbulb"></i> Unser Ansatz</h4>
+                            <p>Kein Funpark, sondern ein pädagogisch geführter Hochseilgarten. Kooperations- und Kommunikationstraining am Boden und in der Höhe. Wir verbinden Neurobiologie mit bewährten Prinzipien aus Kampfkünsten und Atemtechniken - und einer gehörigen Portion Spaß.</p>
+                            <ul>
+                                <li><strong>Realistische Herausforderungen:</strong> Höhe, Unsicherheit, Zeitdruck.</li>
+                                <li><strong>Stresskompetenz im Mittelpunkt:</strong> Achtsamkeit & Fokusverlagerung.</li>
+                            </ul>
+                        </div>
+                        <div class="vehikel-image"><img src="assets/img/kurs_wagniskompetenz.jpg" width="1900" height="1188" alt=""/></div>
+                    </div>
+                    <!-- Dynamische Inhalte -->
+                    <div class="vehikel-subsections">
+                         <div class="vehikel-subsection sub-121 active">
+                            <h5>Waldseilgarten – 1:1 Resilienztraining</h5>
+                            <ul>
+                              <li><strong>Angst als Trainingspartner:</strong> In der Höhe erlebst du deine eigenen Grenzen unmittelbar und lernst, Nervosität und Angst mit Atmung, Fokus und klaren Schritten zu regulieren – statt vor ihnen wegzulaufen.</li>
+                              <li><strong>Echte Wagniskompetenz:</strong> Du übst, Risiko, eigenes Können und Grenzen realistisch einzuschätzen – nicht blind „mutig“, sondern kontrolliert und selbstbestimmt.</li>
+                              <li><strong>Verkörperte Selbstwirksamkeit:</strong> „Ich dachte, ich schaffe das nie – und dann war ich oben." Diese Erfahrung schreibt sich tief in deinen Körper ein und stärkt dein Selbstvertrauen weit stärker als jedes Gespräch.</li>
+                              <li><strong>Übertrag in deinen Alltag:</strong> Wir reflektieren gemeinsam, wie dein Verhalten im Parcours (Zögern, Durchziehen, Abbrechen, Absichern) mit deinen Mustern in Beruf, Schule oder Beziehungen zusammenhängt – und welche neuen Strategien du ausprobieren willst.</li>
+                            </ul>
+                        </div>
+                        <div class="vehikel-subsection sub-schulen">
+                            <h5><i class="fas fa-graduation-cap"></i> Für Schulen & Jugendliche</h5>
+                           <h5>Für Eltern, Kinder, Lehrkräfte und Schulklassen</h5>
+                        <ul>
+                          <li><strong>Innere Stabilität und Emotionskontrolle:</strong>
+                            Kinder und Jugendliche lernen, Aufregung, Angst und Frust im Körper zu spüren und mit Atmung, Fokus und klaren Schritten zu regulieren – das reduziert Ausraster, Blockaden und Machtkämpfe im Familien- und Schulalltag.
+                          </li>
+                          <li><strong>Wagniskompetenz statt Risiko-Vermeidung:</strong>
+                            Echte Höhe und Unsicherheit werden bewusst erlebt – Kinder und Jugendliche lernen, Gefahr, eigenes Können und Grenzen realistisch einzuschätzen, statt entweder alles zu meiden oder sich zu überschätzen.
+                          </li>
+                          <li><strong>Kooperation statt Konkurrenz:</strong>
+                            Aufgaben, die nur im Team lösbar sind, fördern Zuhören, Absprechen, Rollenklärung und gegenseitige Unterstützung – das stärkt Klassengemeinschaft und soziale Kompetenz weit über den Tag im Waldseilgarten hinaus.
+                          </li>
+                          <li><strong>Strukturiertes Konzentrations- und Sinnesschulung:</strong>
+                            Gezielte Übungen für Wahrnehmung, Gleichgewicht, Körper- und Raumgefühl legen die Basis für echte Konzentration – Schülerinnen und Schüler üben, Ablenkungen zu bemerken, ihren Fokus zurückzuholen und im Unterricht präsenter zu sein.
+                          </li>
+                          <li><strong>Vertrauen und Verantwortung:</strong>
+                            Wer gesichert wird und selbst sichert, erfährt unmittelbar, was Verlässlichkeit, Aufmerksamkeit und klare Kommunikation bedeuten – für Freundschaft, Familie und Teams.
+                          </li>
+                          <li><strong>Selbstwirksamkeit im Körper verankern:</strong>
+                            „Ich habe mich das nicht zugetraut – und es doch geschafft." Diese Erfahrung schreibt sich körperlich ein und stärkt Selbstvertrauen stärker als jedes Gespräch oder Arbeitsblatt.
+                          </li>
+                          <li><strong>Gemeinsame Schlüsselerlebnisse:</strong>
+                            Gemeisterte Herausforderungen in der Höhe schweißen zusammen – als Familie, Klasse oder Team – und schaffen Erinnerungen, auf die man in schwierigen Phasen zurückgreifen kann.
+                          </li>
+                        </ul>
+                        </div>
+                        <div class="vehikel-subsection sub-eltern">
+                            <h5><i class="fas fa-graduation-cap"></i> Für Eltern und Kinder</h5>
+                            <ul>
+                          <li><strong>Umgang mit echter Höhe und Angst:</strong> Kinder, Jugendliche und Erwachsene erleben, wie sich Herzklopfen, Unsicherheit und Zweifel anfühlen – und wie sie mit Atem, Fokus und klaren Schritten trotzdem weitergehen können.</li>
+                          <li><strong>Wagniskompetenz statt Risiko-Vermeidung:</strong> Nicht blind „mutig sein“, sondern Gefahr, eigenes Können und Grenzen realistisch einschätzen lernen – eine Kernkompetenz für Alltag, Straßenverkehr, Medien & Peer-Pressure.</li>
+                          <li><strong>Vertrauen und Verantwortung:</strong> Wer gesichert wird und selbst sichert, erfährt unmittelbar, was Verlässlichkeit, Aufmerksamkeit und klare Kommunikation bedeuten – für Freundschaft, Familie und Teams.</li>
+                          <li><strong>Selbstwirksamkeit im Körper verankern:</strong> „Ich habe mich das nicht zugetraut – und es doch geschafft." Diese Erfahrung schreibt sich körperlich ein und stärkt Selbstvertrauen stärker als jedes Gespräch oder Arbeitsblatt.</li>
+                          <li><strong>Gemeinsame Schlüsselerlebnisse:</strong> Gemeisterte Herausforderungen in der Höhe schweißen zusammen – als Familie, Klasse oder Team – und schaffen Erinnerungen, auf die man in schwierigen Phasen zurückgreifen kann.</li>
+                        </ul>
+                        </div>
+                        <div class="vehikel-subsection sub-unternehmen">
+                            <h5><i class="fas fa-briefcase"></i> Für Unternehmen</h5>
+                            <ul>
+                              <li><strong>Recruiting-Assessment (Diagnostik statt Bauchgefühl):</strong> Lebensläufe kann man schönen, Verhalten unter Stress nicht. Wir machen Soft Skills wie Frustrationstoleranz, Problemlösungskompetenz und echte Teamfähigkeit sichtbar, bevor Sie den Arbeitsvertrag unterschreiben – das reduziert teure Fehlbesetzungen drastisch.</li>
+                              <li><strong>Embodied Leadership (Führung spürbar machen):</strong> Führungskräfte erleben, dass sie ein Team nicht steuern können, wenn sie sich selbst nicht regulieren. Im Seilgarten lernen Manager, ihre eigene Stressreaktion (Angst, Druck) physiologisch zu kontrollieren, um auch in Krisenzeiten klar und handlungsfähig zu bleiben.</li>
+                              <li><strong>Psychologische Sicherheit und Vertrauen:</strong> Echte High-Performance-Teams basieren auf Vertrauen, nicht auf bloßer Sympathie. Durch das gegenseitige Sichern werden Hierarchien abgebaut und Silo-Denken durch echte Verbundenheit ersetzt.</li>
+                            </ul>
+                            <div class="highlight-box">
+                                <h5><i class="fas fa-search"></i> Recruiting Assessment Center</h5>
+                                <p><strong>Stress demaskiert.</strong> Fehleinstellungen kosten 30–150% des Jahresgehalts. Unser AC macht Soft Skills sichtbar.</p>
+                            </div>
+                        </div>
+                        <div class="vehikel-subsection sub-blaulicht">
+                            <h5><i class="fas fa-shield-alt"></i> Für Blaulichtverbände</h5>
+                            <h5>Für Blaulichtorganisationen & Einsatzkräfte</h5>
+                            <ul>
+                              <li><strong>Stressresilienz in einsatznahen Szenarien:</strong> Höhe, Unsicherheit und Zeitdruck bilden typische Einsatz-Stressoren ab. Einsatzkräfte trainieren, mit Atem- und Fokus-Techniken ihre Erregung zu regulieren und auch unter Druck klar und handlungsfähig zu bleiben.</li>
+                              <li><strong>Führung & Teamarbeit unter Belastung:</strong> Im gesicherten Setting werden Führungsrollen, Befehlswege und Rückmeldeschleifen erlebbar – wer übernimmt wann Leitung, wie werden Entscheidungen kommuniziert, wie reagiert das Team auf Unsicherheit oder Fehler?</li>
+                              <li><strong>Eigensicherung & Wagniskompetenz:</strong> Teilnehmende lernen, Risiko, eigenes Können und Grenzen realistisch einzuschätzen – nicht „heldenhaft" zu agieren, sondern kontrolliert mutig und sicher.</li>
+                              <li><strong>Kommunikation & Lagebild:</strong> Klare, knappe Ansagen, aktives Zuhören, Rückversicherungen und Handzeichen werden in komplexen Parcours praktisch trainiert – direkt übertragbar auf Einsatzstellen, Großschadenslagen und Mehrfachbelastungen.</li>
+                              <li><strong>Vertrauen in Kamerad:innen und Struktur:</strong> Wer sichert und gesichert wird, erlebt unmittelbar, wie wichtig Verlässlichkeit, Aufmerksamkeit und standardisierte Abläufe sind – das stärkt das Vertrauen in die eigene Einheit und die gemeinsame Einsatzstruktur.</li>
+                              <li><strong>Fehlerkultur & Nachbesprechung:</strong> Im geschützten Raum dürfen Fehler passieren und werden professionell ausgewertet. So entsteht eine konstruktive Feedback- und Lernkultur, die sich positiv auf Einsatznachbesprechungen und psychische Gesundheit auswirkt.</li>
+                              <li><strong>Nachwuchsförderung & Bindung:</strong> Für Jugendgruppen und neue Kräfte bietet der Waldseilgarten einen attraktiven, praxisnahen Zugang zu Kernkompetenzen des Einsatzdienstes – und stärkt Identifikation, Motivation und langfristige Bindung an die Organisation.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. SOIL-TO-TABLE -->
+            <div class="vehikel-card">
+                <div class="vehikel-header" onclick="toggleVehikel(this)">
+                    <div class="vehikel-title-group">
+                        <span class="vehikel-icon"><i class="fas fa-seedling"></i></span>
+                        <div><h3>Soil-to-Table & Permakultur</h3><p>Nahrungskette verstehen - vom Boden bis zum Teller</p></div>
+                    </div>
+                    <div class="vehikel-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="vehikel-detail">
+                    <div class="vehikel-content">
+                        <div class="vehikel-text">
+                            <h4><i class="fas fa-leaf"></i> Ganzheitliches Verständnis</h4>
+                            <p>Ernährung beginnt nicht im Supermarkt, sondern im Boden. Verstehen Sie die komplette Nahrungskette und entwickeln Sie echte Ernährungskompetenz.</p>
+                            <ul>
+                                <li><strong>Bodenbiologie:</strong> Mikroorganismen und Nährstoffkreisläufe verstehen</li>
+                                <li><strong>Anbau & Ernte:</strong> Saisonale, regionale Selbstversorgung</li>
+                                <li><strong>Verarbeitung:</strong> Konservierung und natürliche Zubereitung</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. KAMPFKUNST & FOKUS -->
+            <div class="vehikel-card">
+                <div class="vehikel-header" onclick="toggleVehikel(this)">
+                    <div class="vehikel-title-group">
+                        <span class="vehikel-icon"><i class="fas fa-fist-raised"></i></span>
+                        <div><h3>Kampfkunst & Fokus</h3><p>Sofortiges Feedback für Körper und Geist</p></div>
+                    </div>
+                    <div class="vehikel-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="vehikel-detail">
+                    <div class="vehikel-content">
+                        <div class="vehikel-text">
+                            <h4><i class="fas fa-target"></i> Präzision & Achtsamkeit</h4>
+                            <p>Bogenschießen, Stockfechten und andere Kampfkünste bieten direktes Feedback und schulen Konzentration, Impulskontrolle und Deeskalation.</p>
+                            <ul>
+                                <li><strong>Bogenschießen:</strong> Ruhe, Fokus und Präzision</li>
+                                <li><strong>Stockfechten:</strong> Reaktion und Kontrolle</li>
+                                <li><strong>Deeskalation:</strong> Konflikte gewaltfrei lösen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. WERKSTATT & LABOR -->
+            <div class="vehikel-card">
+                <div class="vehikel-header" onclick="toggleVehikel(this)">
+                    <div class="vehikel-title-group">
+                        <span class="vehikel-icon"><i class="fas fa-tools"></i></span>
+                        <div><h3>Werkstatt & Labor</h3><p>"Begreifen kommt von Greifen" - MINT praktisch erleben</p></div>
+                    </div>
+                    <div class="vehikel-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="vehikel-detail">
+                    <div class="vehikel-content">
+                        <div class="vehikel-text">
+                            <h4><i class="fas fa-microscope"></i> Praktisches Lernen</h4>
+                            <p>Handwerk, MINT-Fächer und Forschung werden durch praktische Anwendung zu gelebtem Wissen.</p>
+                            <ul>
+                                <li><strong>Handwerk:</strong> Traditionelle Fertigkeiten erlernen</li>
+                                <li><strong>MINT Praxis:</strong> Wissenschaft zum Anfassen</li>
+                                <li><strong>Forschung:</strong> Eigene Experimente und Entdeckungen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="back-to-selection" style="text-align: center; margin-top: 40px;">
+            <button class="btn btn-secondary" onclick="backToSelection()">Andere Zielgruppe wählen</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/scripts.js"></script>
+<script src="js/resilienz-check.js"></script>
+
+</body>
+</html>

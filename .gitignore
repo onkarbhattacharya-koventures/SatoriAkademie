@@ -1,0 +1,3270 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Production builds
+dist/
+build/
+*.min.js
+*.min.css
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Ruby
+.bundle/
+.byebug_history
+.gem
+*.gem
+vendor/bundle
+
+# Java
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.externalToolBuilders/
+*.launch
+.pydevproject
+.cproject
+.autotools
+.factorypath
+.buildpath
+.target
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# SublimeText
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration
+config.local.*
+local.*
+
+# Backup files
+*.backup
+*.bak
+
+# Cache directories
+.cache/
+.tmp/
+
+# Generated files
+generated/
+auto-generated/
+
+# Vendor directories
+vendor/
+bower_components/
+
+# Lock files
+composer.lock
+Gemfile.lock
+
+# Certificate files
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Secrets
+secrets/
+*.secret
+
+# Test results
+test-results/
+junit.xml
+coverage.xml
+
+# Screenshots
+screenshots/
+
+# Documentation builds
+docs/_build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Web assets
+*.min.js
+*.min.css
+*.map
+
+# Hugo
+public/
+resources/_gen/
+
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Hexo
+public/
+.deploy*/
+
+# Metals (Scala language server)
+.metals/
+project/.bloop/
+project/project/
+project/target/
+target/
+
+# sbt
+.bloop/
+project/target/
+target/
+
+# Mill
+out/
+
+# Ammonite
+.ammonite/
+
+# Scala Steward
+.github/
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Scala Steward
+.github/
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala Native
+*.nir
+
+# Metals
+.metals/
+
+# Bloop
+.bloop/
+
+# Scala.js
+*.sjsir
+
+# Scala

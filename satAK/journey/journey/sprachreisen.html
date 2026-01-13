@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Lucky Mushroom & Satori Akademie – The Journey</title>
+    <meta name="description" content="Lebensschule statt Sprachreise: Ein zweisprachiges Natur-Camp (DE/EN) mit Voice Labs, 5 Säulen (Atmung, Schlaf, Ernährung, Bewegung, Mind), Klettertraining & Slowfood.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+      /* // DESIGN SYSTEM & GLOBALE STYLES */
+      :root {
+        --brand: #1F6B4A;
+        --sand: #E8E1D5;
+        --cream: #FCFBF7;
+        --dark: #2E2E2E;
+        --muted: #5a5a5a;
+        --radius: 12px;
+      }
+      html { scroll-behavior: smooth; }
+      [id] { scroll-margin-top: 90px; }
+      body { background: var(--cream); color: var(--dark); }
+      .fade-in-section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+      .fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+
+      /* // NAVBAR */
+      .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+      .navbar-brand img { height: 34px; width: auto; }
+
+      /* // HERO & BUTTONS */
+      .hero { background: linear-gradient(180deg, #f7faf7, #ffffff); }
+      .badge-pill { background: var(--sand); color: #222; border-radius: 50rem; padding: .45rem .75rem; font-weight: 600; }
+      .btn-brand { background: var(--brand); color: #fff; }
+      .btn-brand:hover { background: #15533a; color: #fff; }
+      .btn-outline-brand { border-color: var(--brand); color: var(--brand); }
+      .btn-outline-brand:hover { background: var(--brand); color: #fff; }
+      .lucky { width: 84px; height: 84px; object-fit: cover; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+
+      /* // TYPO, KARTEN & ALLGEMEIN */
+      h1, h2, h3, h4, h5 { letter-spacing: .2px; }
+      .card { border: 1px solid #eee; border-radius: var(--radius); }
+      .card .text-success { font-size: .95rem; }
+      .card small a { color: var(--muted); text-decoration: underline; }
+      .note { color: var(--muted); }
+      .figure-caption { color: var(--muted); }
+
+      /* // TEAM & HANDOUT SECTIONS */
+      .team-card-img { height: 250px; object-fit: cover; object-position: center; }
+      .handout-card .bi { font-size: 2rem; color: var(--brand); }
+
+      /* // BILDER & MEDIA-BLOCKS */
+      .media-block { padding: 24px 0; border-top: 1px solid #eee; }
+      .media-block:first-of-type { border-top: none; }
+      .media-img .ratio { border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.06); -webkit-mask-image: -webkit-radial-gradient(white, black); mask-image: radial-gradient(white, black); }
+      .media-img .ratio img { width: 100%; height: 100%; object-fit: cover; }
+      
+      /* // KARUSSELL & THUMBNAILS */
+      .carousel .btn-slide-link { position: relative; z-index: 10; }
+      .thumb-nav-container { position: relative; }
+      .thumb-nav-scroller { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 12px; scroll-behavior: smooth; -ms-overflow-style: none; scrollbar-width: none; }
+      .thumb-nav-scroller::-webkit-scrollbar { display: none; }
+      .thumb-nav-item { flex: 0 0 22%; max-width: 180px; padding: 0; border: 2px solid transparent; border-radius: calc(var(--radius) * 0.75); overflow: hidden; cursor: pointer; transition: border-color .2s ease, opacity .2s ease; opacity: 0.7; }
+      .thumb-nav-item:hover, .thumb-nav-item:focus-visible { opacity: 1; outline: none; }
+      .thumb-nav-item.active { border-color: var(--brand); opacity: 1; }
+      .thumb-nav-item .ratio { border-radius: calc(var(--radius) * 0.6); overflow: hidden; }
+      .thumb-nav-item .ratio img { width: 100%; height: 100%; object-fit: cover; }
+      @media (max-width: 992px) { .thumb-nav-item { flex-basis: 30%; } }
+      @media (max-width: 576px) { .thumb-nav-item { flex-basis: 45%; } }
+      .list-check li { padding-left: 1.5em; text-indent: -1.5em; }
+      .list-check li::before { content: "✓"; color: var(--brand); padding-right: 0.5em; }
+
+      /* // FOOTER */
+      footer { background: #0f3023; color: #cfe9dc; }
+      footer a { color: #cfe9dc; }
+    </style>
+  </head>
+
+  <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+    <!-- // NAVBAR -->
+    <nav id="mainNav" class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <img src="assets/Logo_satori-akademie-20_xs.png" alt="Satori Akademie Logo">
+          <span class="fw-semibold">The Lucky Mushroom × Satori Akademie</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Navigation umschalten">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../../index.html">Startseite</a></li>
+            <li class="nav-item"><a class="nav-link" href="#programm">Warum es wirkt</a></li>
+            <li class="nav-item"><a class="nav-link" href="#wissensbasis">Wissensbasis</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#termine">Preise</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sicherheit">Sicherheit</a></li>
+            <li class="nav-item"><a class="btn btn-brand ms-lg-2 mt-2 mt-lg-0" href="#interesse">Plätze sichern</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- // HERO -->
+    <header class="hero py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop" alt="Waldlichtung mit Sonnenstrahlen, die durch die Bäume scheinen" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <p class="text-success fw-bold text-uppercase mb-1">The Journey</p>
+            <h1 class="display-6 fw-bold">Innere Klarheit - starker Ausdruck. Grundlagen Selbstentfaltung</h1>
+            <p class="lead mt-2">
+              Mehr als eine Sprachreise: The Journey ist eine Lebensschule in der Natur. Wir vermitteln die Grundlagen des Menschlichen Lebens – sachlich, erlebnisbasiert und wissenschaftlich fundiert... und ZWEISPRACHIG!
+            </p>
+            <ul class="mb-3">
+              <li><strong>5 Säulen:</strong> Atmung, Schlaf, Ernährung, Bewegung, Mind</li>
+              <li><strong>Kernkompetenzen:</strong> Meditation, Konzentration, Stressbewältigung, Sinnes‑ & Augenmuskel‑Training, Kommunikation, Wagniskompetenz</li>
+              <li><strong>Praxis:</strong> Voice Labs (DE/EN), Sprechtraining, Gesangstraining, Seilgarten/Klettertraining, Survival‑Basics, Slowfood‑Küche, Natur-Labor, Kanuexpedition</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <span class="badge-pill">8 TN</span>
+              <span class="badge-pill">DE / EN</span>
+              <span class="badge-pill">Büdingen • Schwarzwald • Pigna (IT)</span>
+              <span class="badge-pill">Digital‑Detox‑Light</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a class="btn btn-brand" href="#interesse">Plätze sichern</a>
+              <a class="btn btn-outline-brand" href="#termine">Termine & Preise</a>
+              <button class="btn btn-outline-secondary" data-bs-toggle="collapse" data-bs-target="#transfer" aria-expanded="false" aria-controls="transfer">Transfer anzeigen</button>
+            </div>
+            <div id="transfer" class="collapse mt-3">
+              <div class="border rounded p-3 bg-white">
+                <h6 class="mb-2">Transfer</h6>
+                <p class="mb-1"><strong>Deutschland (optional):</strong> Frankfurt Hbf oder Flughafen FRA • Anreise 13:00 • Abreise 14:00 • 45–80 € pro Strecke</p>
+                <p class="mb-1"><strong>Italien (optional):</strong> Nizza (NCE) oder Genova (GOA) • Sammeltransfer nach Pigna/Al Pagan (2–2,5 h) • 80–120 € pro Strecke • nur 7/14 Tage</p>
+                <p class="note mb-0">Der Transfer ist später im Buchungsprozess als Add‑on auswählbar.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <img class="lucky" src="assets/lucky.jpg" alt="Handpuppe The Lucky Mushroom mit einer Kappe" loading="lazy" decoding="async">
+              <small class="text-muted">Co‑Host: The Lucky Mushroom – Lucky spricht nur mit Kindern.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- // PROGRAMM KARUSSELL -->
+    <section id="programm" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="h3 fw-bold mb-1">Lebensschule – warum The Journey wirkt</h2>
+          <p class="text-muted">Wissenschaftlich fundierte Methoden für eine nachhaltige Entwicklung.</p>
+        </div>
+        <div id="programmCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true" data-bs-pause="false" data-bs-interval="8000" aria-roledescription="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Atmung</h5><div class="text-success fw-semibold">Box Breathing & langsame Atmung zur Stressregulation</div><p class="mt-2 mb-2">Ruhige Nasen-/Zwerchfellatmung mit gleichmäßigen Phasen erhöht vagale Aktivität und HRV, dämpft Stressreaktionen und stabilisiert die Aufmerksamkeit.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1017/S0033291717001003" target="_blank" rel="noopener">Goessl 2017</a>; <a href="https://doi.org/10.3389/fnhum.2018.00353" target="_blank" rel="noopener">Zaccaro 2018</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Bewegung</h5><div class="text-success fw-semibold">Training → weniger psychische Beschwerden</div><p class="mt-2 mb-2">Regelmäßige Aktivität moduliert Stressachsen, Entzündung und Neuroplastizität (z. B. BDNF), was das Depressionsrisiko senkt.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1176/appi.ajp.2018.17111194" target="_blank" rel="noopener">Schuch 2018</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Schlaf</h5><div class="text-success fw-semibold">Licht‑Timing, Bildschirme & Koffein gezielt steuern</div><p class="mt-2 mb-2">Tageslicht stabilisiert die innere Uhr. Kurzwellige Abendbeleuchtung verschiebt Melatonin; Koffein blockiert Adenosin und kann Tiefschlaf mindern.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.1016/j.cub.2013.06.039" target="_blank" rel="noopener">Wright 2013</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-atmung-bewegung-schlaf.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">MBSR, Meditation, Achtsamkeit</h5><div class="text-success fw-semibold">Aufmerksamkeit steuern, Emotionen regulieren</div><p class="mt-2 mb-2">Achtsamkeit stärkt Aufmerksamkeitskontrolle und De‑Identifikation von Gedanken („Dezentrierung“) – hilfreich gegen Stress und Grübeln.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1016/j.cpr.2015.04.006" target="_blank" rel="noopener">Khoury 2015</a>.</small></div></div></div><div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Reflexion & Ausdruck</h5><div class="text-success fw-semibold">Gefühle benennen → mehr Regulation</div><p class="mt-2 mb-2">„Affect Labeling“ (Gefühle in Worte fassen) senkt Amygdala‑Reaktivität. Emotions‑Differenzierung korreliert mit besserer Regulation.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.1111/j.1467-9280.2007.01916.x" target="_blank" rel="noopener">Lieberman 2007</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-mbsr-ausdruck.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Natur & Grünräume</h5><div class="text-success fw-semibold">Mehr Wohlbefinden, weniger Stress</div><p class="mt-2 mb-2">Aufenthalte im Grünen fördern Stimmung und Aufmerksamkeit und sind mit besseren Gesundheits‑Outcomes assoziiert.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1186/s12916-018-0563-4" target="_blank" rel="noopener">Twohig‑Bennett 2018</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Bilingualität</h5><div class="text-success fw-semibold">Metalinguistik & Flexibilität</div><p class="mt-2 mb-2">Bilinguale Lernumfelder trainieren Code‑Switching und metalinguistisches Bewusstsein; die Studienlage ist teils gemischt.</p><small class="text-muted d-block">Überblick: <a href="https://doi.org/10.1177/1745691611401019" target="_blank" rel="noopener">Kroll & Bialystok 2013</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Musik & Sprache</h5><div class="text-success fw-semibold">Rhythmus → Sprachverarbeitung</div><p class="mt-2 mb-2">Musikalisches Training schärft die zeitliche Hörverarbeitung und kann das Sprachverstehen im Störlärm unterstützen.</p><small class="text-muted d-block">Reviews: <a href="https://doi.org/10.1038/nrn2862" target="_blank" rel="noopener">Kraus 2010</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-natur-bilingualitaet-musik.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Erlebnispädagogik</h5><div class="text-success fw-semibold">Stärkt Selbstkontrolle & Sozialverhalten</div><p class="mt-2 mb-2">Sicher strukturierte Outdoorprogramme und SEL‑Ansätze fördern Selbstregulation, Schulbindung und prosoziales Verhalten.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1080/14729679.2013.843143" target="_blank" rel="noopener">Bowen & Neill 2013</a>.</small></div></div></div><div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Aggressionsprävention</h5><div class="text-success fw-semibold">Disruptives Verhalten reduzierbar</div><p class="mt-2 mb-2">Programme mit klaren Regeln, positiver Verstärkung und Kompetenztraining reduzieren aggressives Verhalten signifikant.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.4073/csr.2007.6" target="_blank" rel="noopener">Wilson & Lipsey 2007</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-erlebnispraevention.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Stress → Herz‑Kreislauf</h5><div class="text-success fw-semibold">Job Strain erhöht KHK‑Risiko</div><p class="mt-2 mb-2">Chronischer Stress aktiviert die HPA‑Achse/Sympathikus und fördert Bluthochdruck/Entzündung, was langfristig das KHK‑Risiko erhöht.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1016/S0140-6736(12)60994-5" target="_blank" rel="noopener">Kivimäki 2012</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Stress → Immunsystem</h5><div class="text-success fw-semibold">Langzeitstress schwächt Abwehr</div><p class="mt-2 mb-2">Anhaltender Stress verschiebt die Immunbalance und begünstigt Infekte sowie Entzündungsprozesse.</p<small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1037/0033-2909.130.4.601" target="_blank" rel="noopener">Segerstrom & Miller 2004</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Stress → Stoffwechsel</h5><div class="text-success fw-semibold">Arbeitsstress erhöht T2D‑Risiko</div><p class="mt-2 mb-2">Stresshormone beeinflussen die Glukosehomöostase. Langfristig steigt dadurch das Risiko für Typ-2-Diabetes.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1016/S2213-8587(15)00098-5" target="_blank" rel="noopener">Kivimäki 2015</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-stress-zivilisationskrankheiten.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Grünräume & ADHS</h5><div class="text-success fw-semibold">„Walk in the Park“ verbessert Konzentration</div><p class="mt-2 mb-2">Kurze Aufenthalte im Grünen können bei ADHS die Konzentrationsleistung kurzfristig verbessern (Aufmerksamkeitsrestauration).</p><small class="text-muted d-block">Evidenz (RCT): <a href="https://doi.org/10.1177/1087054708323000" target="_blank" rel="noopener">Faber Taylor & Kuo 2009</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Naturnahe Aktivitäten</h5><div class="text-success fw-semibold">Weniger ADHS‑Symptome</div><p class="mt-2 mb-2">Kinder mit mehr Grünraum‑Aktivitäten zeigen geringere ADHS‑Symptome in Elternberichten (assoziativ).</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.2105/AJPH.94.9.1580" target="_blank" rel="noopener">Kuo & Faber Taylor 2004</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Grün & Kognition</h5><div class="text-success fw-semibold">Bessere kognitive Entwicklung</div><p class="mt-2 mb-2">Mehr Grünflächen um Schulen korrelieren mit besserer Arbeitsgedächtnis‑Entwicklung über die Zeit.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.1073/pnas.1503402112" target="_blank" rel="noopener">Dadvand 2015</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-natur-adhs.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Outdoor‑Zeit & Myopie</h5><div class="text-success fw-semibold">Geringeres Kurzsichtigkeits‑Risiko</div><p class="mt-2 mb-2">Höhere Lichtintensität und Weitblick draußen schützen nachweislich vor Myopie‑Entstehung bei Kindern.</p><small class="text-muted d-block">Evidenz (Meta): <a href="https://doi.org/10.1111/opo.12463" target="_blank" rel="noopener">Xiong 2017</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Konvergenz‑Training</h5><div class="text-success fw-semibold">Lindert Nahseh‑Beschwerden</div><p class="mt-2 mb-2">Bei Konvergenzinsuffizienz verbessert eine strukturierte Therapie die Symptome und Leistung (Kinder, RCT).</p><small class="text-muted d-block">Evidenz (RCT): <a href="https://doi.org/10.1001/archopht.126.10.1336" target="_blank" rel="noopener">CITT 2008</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Digital Eye Strain</h5><div class="text-success fw-semibold">20‑20‑20, Blinzeln, Ergonomie</div><p class="mt-2 mb-2">Regelmäßige Kurzpausen, Blickwechsel nah/fern und Blink‑Training reduzieren Beschwerden bei Bildschirmarbeit.</p><small class="text-muted d-block">Evidenz (Review): <a href="https://doi.org/10.1038/s41433-018-0139-7" target="_blank" rel="noopener">Sheppard & Wolffsohn 2018</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-augentraining.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+            <div class="carousel-item"><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Grüne Lernumgebung</h5><div class="text-success fw-semibold">Schnellere Erholung & Fokus</div><p class="mt-2 mb-2">Klassenräume mit Blick ins Grüne fördern eine schnellere Erholung von Stress und mentaler Fatigue.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.1016/j.landurbplan.2015.11.002" target="_blank" rel="noopener">Li & Sullivan 2016</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Bildschirmzeit – dosiert</h5><div class="text-success fw-semibold">Hohe Dosen ↔ Wohlbefinden ↓</div><p class="mt-2 mb-2">Die Effekte sind dosis- und kontextabhängig; Naturkontakte wirken nachweislich ausgleichend.</p><small class="text-muted d-block">Evidenz: <a href="https://doi.org/10.1016/j.pmedr.2018.10.003" target="_blank" rel="noopener">Twenge & Campbell 2018</a>.</small></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body"><h5 class="card-title mb-1">Naturmechanismen</h5><div class="text-success fw-semibold">Aufmerksamkeit, Stress, Bindung</div><p class="mt-2 mb-2">Naturkontakt adressiert Kernmechanismen (Stressreduktion, Bewegung, soziale Kohäsion) – der ideale Gegenspieler zu Überlastung.</p><small class="text-muted d-block">Evidenz (Review): <a href="https://doi.org/10.3389/fpsyg.2015.01093" target="_blank" rel="noopener">Kuo 2015</a>.</small></div></div></div></div><div class="mt-3"><a class="btn btn-sm btn-outline-secondary btn-slide-link" href="handouts/handout-medien-natur-gruenes-klassenzimmer.html" target="_blank" rel="noopener">Weiterlesen (Handout)</a></div></div>
+          </div>
+        </div>
+        <div class="thumb-nav-container mt-4">
+          <div class="thumb-nav-scroller" role="tablist" aria-label="Programmvorschau">
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="0" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Atmung, Bewegung, Schlaf"><div class="ratio ratio-16x9"><img src="assets/erwachsene-himmelsleiter-hochseilgarten.jpg" alt="Vorschau: Team im Hochseilgarten" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="1" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: MBSR und Ausdruck"><div class="ratio ratio-16x9"><img src="assets/lucky.jpg" alt="Vorschau: Handpuppe Lucky Mushroom" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="2" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Natur, Bilingualität, Musik"><div class="ratio ratio-16x9"><img src="assets/bushcraft-feuer.jpg" alt="Vorschau: Feuer machen mit Feuerstahl" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="3" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Erlebnispädagogik"><div class="ratio ratio-16x9"><img src="assets/waldseilgarten-trapez.jpg" alt="Vorschau: Sprung im Waldseilgarten" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="4" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Stress und Gesundheit"><div class="ratio ratio-16x9"><img src="assets/catering-orangen.jpg" alt="Vorschau: Gesunde Ernährung mit Orangen" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="5" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Natur und ADHS"><div class="ratio ratio-16x9"><img src="assets/permakultur-beet.png" alt="Vorschau: Permakultur Beet" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="6" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Augentraining"><div class="ratio ratio-16x9"><img src="assets/kampfkunst-stock.jpg" alt="Vorschau: Stockkampf-Übung" loading="lazy"></div></button>
+            <button type="button" data-bs-target="#programmCarousel" data-bs-slide-to="7" class="thumb-nav-item" role="tab" aria-controls="programmCarousel" aria-label="Zum Programm: Medien und Natur"><div class="ratio ratio-16x9"><img src="assets/kanu-gruppe.png" alt="Vorschau: Kanu Gruppe am Ufer" loading="lazy"></div></button>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center gap-3 mt-3">
+          <button id="carouselPrevBtn" class="btn btn-outline-secondary" aria-controls="programmCarousel">← Zurück</button>
+          <button id="carouselToggle" class="btn btn-sm btn-outline-secondary" aria-label="Autoplay pausieren" aria-pressed="false">Pause</button>
+          <button id="carouselNextBtn" class="btn btn-outline-secondary" aria-controls="programmCarousel">Weiter →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- // WISSENSBASIS / HANDOUTS -->
+    <section id="wissensbasis" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+          <h2 class="h3 fw-bold">Fundiert & Transparent: Unsere Wissensbasis</h2>
+          <p class="text-muted">Unser Programm basiert auf wissenschaftlicher Evidenz. Für alle, die tiefer einsteigen möchten, stellen wir hier unsere Handouts zur Verfügung, die die Grundlagen unserer Arbeit beleuchten.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-lungs-fill mb-2"></i><h5 class="card-title fs-6">Atmung, Bewegung, Schlaf</h5><a href="handouts/handout-atmung-bewegung-schlaf.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-chat-left-dots-fill mb-2"></i><h5 class="card-title fs-6">MBSR & Ausdruck</h5><a href="handouts/handout-mbsr-ausdruck.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-tree-fill mb-2"></i><h5 class="card-title fs-6">Natur, Bilingualität, Musik</h5><a href="handouts/handout-natur-bilingualitaet-musik.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-shield-check mb-2"></i><h5 class="card-title fs-6">Erlebnispädagogik & Prävention</h5><a href="handouts/handout-erlebnispraevention.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-heart-pulse-fill mb-2"></i><h5 class="card-title fs-6">Stress & Zivilisationskrankheiten</h5><a href="handouts/handout-stress-zivilisationskrankheiten.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-brightness-high-fill mb-2"></i><h5 class="card-title fs-6">Natur & ADHS</h5><a href="handouts/handout-natur-adhs.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-eye-fill mb-2"></i><h5 class="card-title fs-6">Augentraining & Myopie</h5><a href="handouts/handout-augentraining.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+          <div class="col-md-6 col-lg-3 d-flex"><div class="card handout-card h-100 text-center"><div class="card-body d-flex flex-column"><i class="bi bi-display-fill mb-2"></i><h5 class="card-title fs-6">Medien & Grünes Klassenzimmer</h5><a href="handouts/handout-medien-natur-gruenes-klassenzimmer.html" class="btn btn-outline-brand btn-sm mt-auto" target="_blank" rel="noopener">Handout lesen</a></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- // PRAXIS (GALERIE) -->
+    <section id="galerie" class="py-5 fade-in-section">
+      <div class="container">
+        <h2 class="h3 fw-bold mb-4">Praxis – so sieht es aus</h2>
+        <div id="waldseilgarten" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6 order-md-2"><div class="media-img"><div class="ratio ratio-16x9"><img src="assets/waldseilgarten-trapez.jpg" alt="Gesicherter Sprung an ein Trapez im Waldseilgarten; Helm und Gurt sichtbar." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Angst ist oft nur ein gesunder Anzeiger für mangeldes Training</small></div></div></div><div class="col-md-6 order-md-1"><h5>Laubfrosch Waldseilgarten (ERCA‑Standards)</h5><p>Teamchallenges, gesicherte Sprünge, Toprope – Wagniskompetenz mit klaren Sicherheitsbriefings und altersgerechter Progression. Reaktionen kontrollieren lernen.</p><div class="media-img mt-3"><div class="ratio ratio-16x9"><img src="assets/erwachsene-himmelsleiter-hochseilgarten.jpg" alt="Gesichertes Team überwindet die Himmelsleiter; Helm und Gurt sichtbar." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Die Komfortzone im Team verlassen, Vertrauen stärken</small></div></div><p class="mt-3">Der Waldseilgarten Laubfrosch ist einer der letzten pädagogischen Hochseilgärten in naturbelassenem Eichenwald bei Büdingen.</p></div></div></div>
+        <div id="kampfkunst" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6"><div class="media-img"><div class="ratio ratio-16x9"><img src="assets/kampfkunst-stock.jpg" alt="Zwei Personen üben Stockdrills auf einer Wiese in sicherem Abstand." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Flow‑Drills steigern Fokus, Timing und Körperspannung.</small></div></div></div><div class="col-md-6"><h5>Kampfkunst: Stock‑ und Flow‑Drills</h5><p>Entdecke die Kunst des Stockfechtens. Diese intensive Bewegungskunst schult weit mehr als Technik: Du stärkst Konzentration, Koordination und Selbstwahrnehmung. Sicherheit entsteht durch Achtsamkeit und Respekt.</p></div></div></div>
+        <div id="bushcraft" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6 order-md-2"><div class="media-img"><div class="ratio ratio-16x9"><img src="assets/bushcraft-feuer.jpg" alt="Jugendlicher zündet mit Feuerstahl unter Aufsicht Zunder an." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Bowdrill, Schlageisen, Lupe, Batterien...</small></div></div></div><div class="col-md-6 order-md-1"><h5>Bushcraft, Survival und Outdoor</h5><p>Feuer ohne Streichhölzer entfachen, Wasser aufbereiten, Unterschlupf bauen. Doch es geht um mehr als Techniken – stärke dein Mindset durch gezielte Team-Challenges. In unserer digitalisierten Welt bietet dies einen wertvollen Anker.</p></div></div></div>
+        <div id="permakultur" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6"><h5>Selbstversorgung in Harmonie mit Mutter Natur</h5><p><b>Dumme rennen, Kluge warten, Weise gehen in den Garten.</b><br>Wir lernen Grundprinzipien der Permakultur, Kreislaufwirtschaft und den Zusammenhang von Ernährung und Gesundheit kennen.</p><div class="media-img mt-3"><div class="ratio ratio-16x9"><img src="assets/permakultur-beet.png" alt="Permakultur‑Beet mit jungen Gemüsepflanzen in Mischkultur." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Vom Boden zum Teller: Anbau mikrobiologisch verstehen.</small></div></div></div><div class="col-md-6"><p>Wir machen Wildkräuter-Tees, Salate, Tinkturen, vermehren Heilkräuter und mikroskopieren Bodenproben. Wir kultivieren effektive Mikroorganismen und vermentieren Pflanzen zu Bodenhilfsstoffen.</p><div class="media-img mt-3"><div class="ratio ratio-16x9"><img src="assets/spitzi-portait-skizze.jpg" alt="Grafik Spitzwegerich Skizze." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Spitzwegerich-Extrakt lindert nachweislich Juckreiz.</small></div></div></div></div></div>
+        <div id="slowfood" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6"><div class="media-img"><div class="ratio ratio-16x9"><img src="assets/catering-orangen.jpg" alt="Fein geschnittene Orangen für ein naturbelassenes Menü." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Frisch, saisonal, minimal verarbeitet.</small></div></div></div><div class="col-md-6"><h5>Biodynamisches Slowfood - High Class Catering</h5><p>Vegetarisch als Standard. Zuckerfrei, salzreduziert, ohne künstliche Zusätze. Ayurvedisch inspirierte Menüs – mit lokalen, saisonalen Zutaten.</p><div class="media-img mt-3"><div class="ratio ratio-16x9"><img src="assets/draussen_kochen_lagerfeuer.jpg" alt="Kochen am Lagerfeuer mit Gusseisen/Dutch Oven." loading="lazy"></div></div></div></div></div>
+        <div id="kanu" class="media-block"><div class="row g-4 align-items-center"><div class="col-md-6 order-md-2"><div class="media-img"><div class="ratio ratio-16x9"><img src="assets/kanu-gruppe.png" alt="Gruppe mit Rettungswesten beim Start einer Kanutour im Flachwasser." loading="lazy"></div><div class="mt-2"><small class="figure-caption">Kanu-Tour meets Survival Camp.</small></div></div></div><div class="col-md-6 order-md-1"><h5>Kanu‑Modul (DE/FR/CH - min. 7 Tage)</h5><p>Routenhygiene, Strömung lesen, Teamtaktik. Wetter‑Stop‑Regel, dokumentierter Notfallplan. Survival-Kurs, Wildpflanzen, Wasseraufbereitung, Übernachtung im eigenen Shelter möglich.</p></div></div></div>
+      </div>
+    </section>
+
+    <!-- // TEAM-SEKTION -->
+    <section id="team" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+          <h2 class="h3 fw-bold">Wer wir sind – Das Team</h2>
+          <p class="text-muted">Vertrauen ist die Basis unserer Arbeit. Hinter der Satori Akademie steht ein Team aus erfahrenen Pädagogen, Trainern und Visionären, die ihre Leidenschaft für Natur und Potentialentfaltung teilen.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4"><div class="card h-100 text-center"><img src="assets/satori-akademie-20-01.png" class="card-img-top team-card-img" alt="Christopher Sartory, Gründer der Satori Akademie"><div class="card-body"><h5 class="card-title">Christopher Sartory</h5><p class="card-subtitle mb-2 text-muted">Gründer, Wildnis- & Erlebnispädagoge</p><p class="card-text small">Als Gründer und Herz der Satori Akademie verbindet Christopher seine Expertise als zertifizierter Hochseilgartentrainer (ERCA) mit tiefem Wissen in Permakultur, Bushcraft und Outdoor Cooking. Seine Vision: nachhaltige Potentialentfaltungsprogramme, die Selbstbewusstsein, Willensstärke und Naturverbindung fördern.</p></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="card h-100 text-center"><img src="assets/Leo and the lucky mushroom.webp" class="card-img-top team-card-img" alt="Leo und die Handpuppe The Lucky Mushroom"><div class="card-body"><h5 class="card-title">Leo & The Lucky Mushroom</h5><p class="card-subtitle mb-2 text-muted">Co-Host & Puppenspieler</p><p class="card-text small">Leo ist ein erfahrener Puppenspieler und Pädagoge, der mit "The Lucky Mushroom" eine einzigartige Brücke zu den Kindern schlägt. Lucky ist der magische Freund, der Eis bricht, Geheimnisse teilt und nur mit den Kindern spricht, um eine vertrauensvolle und spielerische Lernatmosphäre zu schaffen.</p></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="card h-100 text-center bg-light"><div class="card-body d-flex flex-column justify-content-center"><h5 class="card-title">Unser Experten-Netzwerk</h5><p class="card-subtitle mb-2 text-muted">Vielfältige Kompetenzen für ganzheitliche Erlebnisse</p><p class="card-text small">Wir arbeiten mit einem ausgewählten Netzwerk an freiberuflichen Zirkus- und Wildnispädagogen, Heilerziehungspflegern sowie zertifizierten Trainern (u.a. für Selbstverteidigung, Yoga, Bodyweight), um für jedes Camp ein vielseitiges und sicheres Programm zu gewährleisten.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- // TERMINE & PREISE -->
+    <section id="termine" class="py-5">
+      <div class="container">
+        <h2 class="h3 fw-bold mb-4 text-center">Formate, Orte & Preise</h2>
+        <div class="table-responsive">
+          <table class="table align-middle">
+            <thead class="table-light"><tr><th>Ort</th><th>Format</th><th>Standard</th><th>Premium</th><th>Signature</th></tr></thead>
+            <tbody>
+              <tr><td>Deutschland</td><td>Wochenende</td><td>990 €</td><td>1.390 €</td><td>2.090 €</td></tr>
+              <tr><td>Deutschland</td><td>7 Tage</td><td>2.790 €</td><td>3.790 €</td><td>5.290 €</td></tr>
+              <tr><td>Deutschland</td><td>14 Tage</td><td>4.990 €</td><td>7.490 €</td><td>9.990 €</td></tr>
+              <tr><td>Kanu - Deutschland</td><td>Wochenende</td><td>990 €</td><td>1.390 €</td><td>2.090 €</td></tr>
+              <tr><td>Kanu - Deutschland</td><td>7 Tage</td><td>2.790 €</td><td>3.790 €</td><td>5.290 €</td></tr>
+              <tr><td>Kanu - Frankreich</td><td>7 Tage</td><td>3.350 €</td><td>4.550 €</td><td>6.350 €</td></tr>
+              <tr><td>Kanu - Schweiz</td><td>7 Tage</td><td>3.350 €</td><td>4.550 €</td><td>6.350 €</td></tr>
+              <tr><td>Italien (Al Pagan)</td><td>7 Tage</td><td>3.350 €</td><td>4.550 €</td><td>6.350 €</td></tr>
+              <tr><td>Italien (Al Pagan)</td><td>14 Tage</td><td>5.990 €</td><td>8.990 €</td><td>11.990 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note text-center">Alle Preise pro TN, zzgl. USt. Italien +20%. Keine Wochenenden in Italien. Details zu den Paketen siehe unten.</p>
+      </div>
+    </section>
+    
+    <!-- // PAKET-DETAILS -->
+    <section id="pakete" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="h3 fw-bold mb-4 text-center">Was die Pakete beinhalten</h2>
+        <div class="row g-4">
+          <div class="col-lg-4 d-flex"><div class="card w-100"><div class="card-body d-flex flex-column"><h5 class="card-title">Standard</h5><p class="card-text">Das Kernprogramm mit allen Gruppenaktivitäten, Workshops und der vollen Camp-Erfahrung.</p><ul class="list-unstyled list-check mt-auto"><li>Alle 5-Säulen-Module</li><li>Alle Gruppen-Workshops (Voice, Praxis)</li><li>Vollverpflegung (biodynam. Slowfood)</li><li>Standard-Unterkunft</li></ul></div></div></div>
+          <div class="col-lg-4 d-flex"><div class="card w-100 border-success border-2"><div class="card-body d-flex flex-column"><h5 class="card-title text-success">Premium <span class="badge bg-success-subtle text-success-emphasis rounded-pill">Beliebt</span></h5><p class="card-text">Alles aus Standard, plus gezielte individuelle Förderung für maximale persönliche Entwicklung.</p><ul class="list-unstyled list-check mt-auto"><li><strong>Alles aus Standard, plus:</strong></li><li>2 × 1:1 Coaching-Session (à 45 Min.)</li><li>Persönliche Zielsetzung & Analyse</li><li>Detailliertes Abschluss-Feedback</li><li>Aufgewertete Unterkunft (falls verfügbar)</li></ul></div></div></div>
+          <div class="col-lg-4 d-flex"><div class="card w-100"><div class="card-body d-flex flex-column"><h5 class="card-title">Signature</h5><p class="card-text">Das exklusive Komplettpaket für eine unvergessliche, dokumentierte Reise mit nachhaltigem Impact.</p><ul class="list-unstyled list-check mt-auto"><li><strong>Alles aus Premium, plus:</strong></li><li>Professionelles Medien-Paket (Video/Podcast)</li><li>Exklusives Survival-Ausrüstungs-Kit</li><li>3 Monate Follow-up Online-Coaching</li><li>Private Transfer-Option</li></ul></div></div></div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- // SICHERHEIT -->
+    <section id="sicherheit" class="py-5">
+      <div class="container">
+        <h2 class="h3 fw-bold mb-3">Sicherheit & Verantwortung</h2>
+        <div class="row g-3">
+          <div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title">Kinderschutz & Outdoor</h5><p class="mb-1">Kinderschutzleitlinie, Verhaltenskodex, erweiterte Führungszeugnisse.</p><p class="mb-1">ERCA‑orientierte Sicherung, Wetter‑/Notfallprotokolle, dokumentierte Briefings.</p><p class="mb-0">Digital‑Detox‑Light: Handysafe, 30 Min Kontaktfenster.</p></div></div></div>
+          <div class="col-md-6"><div class="card h-100"><div class="card-body"><h5 class="card-title">Kanu‑Module</h5><p class="mb-1">Rettungswesten Pflicht, geschulte Aufsicht (max. 1:6 auf dem Wasser).</p><p class="mb-1">Wetter‑/Gewitter‑Stop mit Alternativprogramm.</p><p class="mb-0">Schwimmfähigkeits‑Abfrage im Anmeldeformular.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- // INTERESSE (FORMULAR) -->
+    <section id="interesse" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mx-auto" style="max-width: 600px;"><h2 class="h3 fw-bold mb-2">Interesse vormerken – unverbindlich</h2><p class="mb-4">Trag dich ein, wir melden uns persönlich und halten 48 h einen Platz für dich frei. Keine automatische Buchung, keine Zahlung.</p></div>
+        <form class="mx-auto" style="max-width:700px" onsubmit="alert('Danke! Deine Anfrage wurde versendet. (Dies ist eine Vorschau – es wurde nichts gesendet)'); return false;">
+          <div class="row g-3">
+            <div class="col-md-6"><label for="formName" class="form-label">Vor- und Nachname</label><input id="formName" type="text" class="form-control" required></div>
+            <div class="col-md-6"><label for="formEmail" class="form-label">E‑Mail</label><input id="formEmail" type="email" class="form-control" required></div>
+            <div class="col-md-6"><label for="formAge" class="form-label">Alter des Kindes</label><select id="formAge" class="form-select"><option>9–12</option><option>13–15</option><option>16–18</option></select></div>
+            <div class="col-md-6"><label for="formFormat" class="form-label">Ort & Format</label><select id="formFormat" class="form-select"><option>DE – Wochenende</option><option>DE – 7 Tage</option><option>DE – 14 Tage</option><option>Kanu-DE – Wochenende</option><option>Kanu-DE – 7 Tage</option><option>Kanu-FR – 7 Tage</option><option>Kanu-CH – 7 Tage</option><option>IT – 7 Tage</option><option>IT – 14 Tage</option></select></div>
+            <div class="col-12"><label for="formMessage" class="form-label">Nachricht (optional)</label><textarea id="formMessage" class="form-control" rows="3"></textarea></div>
+          </div>
+          <div class="text-center mt-3"><button class="btn btn-brand btn-lg">Unverbindlich anfragen</button></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- // FOOTER -->
+    <footer class="py-4">
+      <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div><strong>Satori Akademie – URBAN CREATIVES</strong><br>Christopher Sartory • Weinbergstraße 25 • D‑63683 Ortenberg<br><a href="tel:+491704797822">+49 (0)170 / 47 97 822</a> • <a href="mailto:info@satori-akademie.de">info@satori-akademie.de</a></div>
+        <div class="text-lg-end"><a href="#">Impressum</a> • <a href="#">AGB</a> • <a href="#">Datenschutz</a><br><small>Vorschau – keine Zahlung aktiv.</small></div>
+      </div>
+    </footer>
+
+    <!-- // SCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // // ANIMATION ON SCROLL
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in-section').forEach(section => { observer.observe(section); });
+
+        // // PROGRAMM CAROUSEL & THUMBS STEUERUNG
+        const carouselEl = document.getElementById('programmCarousel');
+        if (!carouselEl) return;
+        
+        const carousel = new bootstrap.Carousel(carouselEl, { interval: 8000, pause: false, ride: 'carousel', wrap: true, touch: true });
+        const toggleBtn = document.getElementById('carouselToggle');
+        let isPausedByButton = false;
+
+        if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+            carousel.pause(); isPausedByButton = true; toggleBtn.textContent = 'Play'; toggleBtn.setAttribute('aria-pressed', 'true');
+        }
+
+        toggleBtn.addEventListener('click', function () {
+            if (isPausedByButton) {
+                carousel.cycle(); this.textContent = 'Pause'; this.setAttribute('aria-pressed', 'false');
+            } else {
+                carousel.pause(); this.textContent = 'Play'; this.setAttribute('aria-pressed', 'true');
+            }
+            isPausedByButton = !isPausedByButton;
+        });
+
+        const prevBtn = document.getElementById('carouselPrevBtn');
+        const nextBtn = document.getElementById('carouselNextBtn');
+        const thumbs = document.querySelectorAll('.thumb-nav-item');
+        const scroller = document.querySelector('.thumb-nav-scroller');
+        let isUserInteraction = false;
+
+        const updateActiveThumbClass = (index) => {
+          thumbs.forEach((thumb, i) => {
+            thumb.classList.toggle('active', i === index);
+            thumb.setAttribute('aria-selected', String(i === index));
+          });
+        };
+        
+        const scrollThumbBarTo = (index) => {
+          const thumb = thumbs[index];
+          if (thumb && scroller) {
+            const scrollLeft = thumb.offsetLeft - (scroller.offsetWidth / 2) + (thumb.offsetWidth / 2);
+            scroller.scrollLeft = scrollLeft;
+          }
+        };
+
+        // User interactions set the flag
+        [prevBtn, nextBtn, ...thumbs].forEach(el => {
+          el?.addEventListener('click', () => { isUserInteraction = true; });
+        });
+        
+        carouselEl.addEventListener('slide.bs.carousel', event => {
+          // Update visual class always
+          updateActiveThumbClass(event.to);
+          
+          // Scroll bar ONLY if it was a user interaction
+          if (isUserInteraction) {
+            scrollThumbBarTo(event.to);
+          }
+        });
+
+        // Reset flag after transition is complete
+        carouselEl.addEventListener('slid.bs.carousel', () => {
+          isUserInteraction = false;
+        });
+
+        // Initial set
+        const initialActiveIndex = Array.from(carouselEl.querySelectorAll('.carousel-item')).indexOf(carouselEl.querySelector('.carousel-item.active'));
+        if (initialActiveIndex !== -1) {
+          updateActiveThumbClass(initialActiveIndex);
+          scrollThumbBarTo(initialActiveIndex);
+        }
+      });
+    </script>
+  </body>
+</html>
