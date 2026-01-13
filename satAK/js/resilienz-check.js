@@ -5,27 +5,30 @@ function selectTarget(targetId) {
     // Hide target selection
     document.getElementById('target-selection').style.display = 'none';
 
-    // Show vehikel area
-    document.getElementById('vehikel-area').style.display = 'block';
+    // Show quiz area
+    document.getElementById('quiz-area').style.display = 'block';
 
-    // Hide all vehikel subsections
-    document.querySelectorAll('.vehikel-subsection').forEach(subsection => {
-        subsection.classList.remove('active');
+    // Hide all quiz sections
+    document.querySelectorAll('.quiz-section').forEach(section => {
+        section.style.display = 'none';
     });
 
-    // Show selected vehikel subsection
-    const activeSubsection = document.querySelector('.sub-' + targetId);
-    if (activeSubsection) {
-        activeSubsection.classList.add('active');
+    // Show selected quiz section
+    const quizSection = document.getElementById('quiz-' + targetId);
+    if (quizSection) {
+        quizSection.style.display = 'block';
     }
 
-    // Scroll to vehikel area
-    document.getElementById('vehikel-area').scrollIntoView({ behavior: 'smooth' });
+    // Scroll to quiz area
+    document.getElementById('quiz-area').scrollIntoView({ behavior: 'smooth' });
 }
 
 function backToSelection() {
     // Show target selection
     document.getElementById('target-selection').style.display = 'block';
+
+    // Hide quiz area
+    document.getElementById('quiz-area').style.display = 'none';
 
     // Hide vehikel area
     document.getElementById('vehikel-area').style.display = 'none';
