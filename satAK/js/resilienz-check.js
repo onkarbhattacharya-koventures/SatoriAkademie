@@ -48,6 +48,25 @@ function showResult(btn) {
     card.querySelector('.quiz-intro').style.display = 'none';
     btn.parentElement.style.display = 'none';
     card.querySelector('.result-view').classList.add('active');
+
+    // Get the target ID from the quiz section
+    const quizSection = btn.closest('.quiz-section');
+    const targetId = quizSection.id.split('-')[1];
+
+    // Show vehikel area
+    document.getElementById('vehikel-area').style.display = 'block';
+
+    // Set active subsection in vehikel area based on target
+    document.querySelectorAll('.vehikel-subsection').forEach(sub => {
+        sub.classList.remove('active');
+    });
+    const activeSub = document.querySelector('.sub-' + targetId);
+    if (activeSub) {
+        activeSub.classList.add('active');
+    }
+
+    // Scroll to vehikel area
+    document.getElementById('vehikel-area').scrollIntoView({ behavior: 'smooth' });
 }
 
 // Vehikel Toggle Function
